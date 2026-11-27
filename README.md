@@ -16,10 +16,10 @@ npm run build
 cp .env.example .env
 php artisan key:generate
 ```
+Update the `DB_*` variables in `.env` with your PostgreSQL credentials.
 
 ### 3. Database setup & seed
 ```bash
-touch database/database.sqlite
 php artisan migrate --seed
 ```
 
